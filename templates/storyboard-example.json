@@ -1,0 +1,275 @@
+{
+  "version": 1,
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 46.8
+  },
+  "audio": "voice/take.wav",
+  "palette": {
+    "id": "01",
+    "name": "warm-dark",
+    "background": "#0b0b0c",
+    "text": "#faf9f6",
+    "accent": "#f7d6b2"
+  },
+  "timing_source": {
+    "file": "voice/timestamps.json",
+    "engine": "faster-whisper",
+    "model": "small",
+    "language": "zh",
+    "note": "Scene boundaries snap to word timestamps from the real narration. Never divide time evenly by character count."
+  },
+  "preview": {
+    "enabled": true,
+    "seconds": 15,
+    "frames": "0-449",
+    "output": "demo/Demo-15s.mp4"
+  },
+  "scenes": [
+    {
+      "id": "s01-hook",
+      "start": 0,
+      "end": 5.6,
+      "start_frame": 0,
+      "end_frame": 168,
+      "card": {
+        "type": "title",
+        "title": [
+          "长帖别只发文字"
+        ],
+        "subtitle": "改成一条教程视频"
+      },
+      "callouts": [],
+      "insert": null,
+      "subtitles": [
+        {
+          "start": 0.32,
+          "end": 2.9,
+          "text": "写了一篇很长的帖子，发出去没人看完？"
+        },
+        {
+          "start": 3.05,
+          "end": 5.6,
+          "text": "把它改成一条教程视频，步骤一眼就能看懂。"
+        }
+      ]
+    },
+    {
+      "id": "s02-step1",
+      "start": 5.6,
+      "end": 17.4,
+      "start_frame": 168,
+      "end_frame": 522,
+      "card": {
+        "type": "steps",
+        "step": 1,
+        "title": [
+          "先选一个角度"
+        ],
+        "lines": [
+          "只讲一件事",
+          "其余内容删掉"
+        ]
+      },
+      "callouts": [
+        {
+          "start": 8.1,
+          "end": 11.2,
+          "text": "3 到 5 个角度里选 1 个",
+          "anchor": "right"
+        }
+      ],
+      "insert": null,
+      "subtitles": [
+        {
+          "start": 5.8,
+          "end": 9.4,
+          "text": "第一步，从长帖里挑一个角度。"
+        },
+        {
+          "start": 9.6,
+          "end": 13.7,
+          "text": "一条视频只讲一件事，其他内容先放下。"
+        },
+        {
+          "start": 13.9,
+          "end": 17.4,
+          "text": "这样观众才知道这条视频能帮他学会什么。"
+        }
+      ]
+    },
+    {
+      "id": "s03-step2",
+      "start": 17.4,
+      "end": 30.2,
+      "start_frame": 522,
+      "end_frame": 906,
+      "card": {
+        "type": "steps",
+        "step": 2,
+        "title": [
+          "写口播稿"
+        ],
+        "lines": [
+          "钩子开头",
+          "三步讲清"
+        ]
+      },
+      "callouts": [
+        {
+          "start": 21,
+          "end": 24.5,
+          "text": "定稿前不配音",
+          "anchor": "left"
+        }
+      ],
+      "insert": {
+        "type": "screenshot",
+        "src": "assets/script-draft.png",
+        "start": 18,
+        "end": 30.2,
+        "label": null
+      },
+      "subtitles": [
+        {
+          "start": 17.6,
+          "end": 21.3,
+          "text": "第二步，按这个角度写口播稿。"
+        },
+        {
+          "start": 21.5,
+          "end": 26,
+          "text": "开头一句话抓住人，中间按步骤讲。"
+        },
+        {
+          "start": 26.2,
+          "end": 30.2,
+          "text": "稿子确认之前，不要开始配音。"
+        }
+      ]
+    },
+    {
+      "id": "s04-step3",
+      "start": 30.2,
+      "end": 41,
+      "start_frame": 906,
+      "end_frame": 1230,
+      "card": {
+        "type": "steps",
+        "step": 3,
+        "title": [
+          "先看 15 秒样片"
+        ],
+        "lines": [
+          "确认节奏和风格",
+          "再渲染全片"
+        ]
+      },
+      "callouts": [
+        {
+          "start": 33.4,
+          "end": 37,
+          "text": "只渲染前 15 秒",
+          "anchor": "right"
+        }
+      ],
+      "insert": {
+        "type": "clip",
+        "src": "assets/demo-preview.mp4",
+        "start": 31,
+        "end": 40.5,
+        "label": "示意图"
+      },
+      "subtitles": [
+        {
+          "start": 30.4,
+          "end": 34.2,
+          "text": "第三步，先渲染前十五秒样片。"
+        },
+        {
+          "start": 34.4,
+          "end": 38.1,
+          "text": "看看节奏和风格对不对。"
+        },
+        {
+          "start": 38.3,
+          "end": 41,
+          "text": "确认以后再做完整版。"
+        }
+      ]
+    },
+    {
+      "id": "s05-recap",
+      "start": 41,
+      "end": 46.8,
+      "start_frame": 1230,
+      "end_frame": 1404,
+      "card": {
+        "type": "recap",
+        "title": [
+          "选角度，写稿，看样片"
+        ],
+        "lines": [
+          "三步把长帖变成教程视频"
+        ]
+      },
+      "callouts": [],
+      "insert": null,
+      "subtitles": [
+        {
+          "start": 41.2,
+          "end": 44.3,
+          "text": "选角度，写稿，先看样片。"
+        },
+        {
+          "start": 44.5,
+          "end": 46.8,
+          "text": "照这个顺序做，返工就少很多。"
+        }
+      ]
+    }
+  ],
+  "word_example": {
+    "note": "Excerpt from voice/timestamps.json. Words carry the real start and end times used to place captions and callouts.",
+    "segment": {
+      "id": 0,
+      "start": 0.32,
+      "end": 2.9,
+      "text": "写了一篇很长的帖子，发出去没人看完？",
+      "words": [
+        {
+          "word": "写了",
+          "start": 0.32,
+          "end": 0.7
+        },
+        {
+          "word": "一篇",
+          "start": 0.7,
+          "end": 1.02
+        },
+        {
+          "word": "很长的",
+          "start": 1.02,
+          "end": 1.5
+        },
+        {
+          "word": "帖子",
+          "start": 1.5,
+          "end": 1.96
+        },
+        {
+          "word": "发出去",
+          "start": 2.1,
+          "end": 2.48
+        },
+        {
+          "word": "没人看完",
+          "start": 2.48,
+          "end": 2.9
+        }
+      ]
+    }
+  }
+}
