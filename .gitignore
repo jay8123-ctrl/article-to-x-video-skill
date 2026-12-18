@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Per-video project folders and generated media
+article-video/
+rv/out/
+demo/
+out/
+voice/
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.m4a
+
+# Model caches
+models/
+.cache/
+
+# Secrets
+.env
+.env.*
+
+# Editors and OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
